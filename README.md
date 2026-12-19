@@ -18,6 +18,8 @@ https://github.com/user-attachments/assets/884cff5d-e37e-49c3-9bb7-8fbcf118e2ee
   <img alt="MCP server: protocol 2026-07-28" src="https://img.shields.io/badge/MCP%20server-2026--07--28-a855f7?style=flat-square">
 </p>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dagoste-reverseai-33fe15eb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dagoste-reverseai-33fe15eb)
+
 <p align="center">
   <a href="#why-reverseai">Why</a> ·
   <a href="#what-it-analyses">What it analyses</a> ·
